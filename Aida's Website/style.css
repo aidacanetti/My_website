@@ -1,0 +1,55 @@
+body {
+    background-image: url("image%20folder/oregon.jpg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+
+    cursor: url("image%20folder/mousepointer.png"), auto;
+}
+
+h1 {
+    color: white;
+}
+.image-2{
+    position: absolute;
+    top: 30px;
+    left: 40px;
+    width: 600px;
+}
+
+.image-1 {
+    position: absolute;
+    top: 30px;
+    left: 650px;
+    width: 600px;
+}
+
+.gator-image {
+    position: absolute;
+    top: 100px;
+    left: 1600px;
+    width: 550px;
+}
+
+.babyme-image {
+    position: absolute;
+    top: 550px;
+    left: 1100px;
+    width: 450px;
+}
+
+.lab-image {
+    position: absolute;
+    top: 700px;
+    left: 750px;
+    width: 450px;
+}
+
+.cat-image {
+    position: absolute;
+    top: 950px;
+    left: 1200px;
+    width: 300px;
+}
+
